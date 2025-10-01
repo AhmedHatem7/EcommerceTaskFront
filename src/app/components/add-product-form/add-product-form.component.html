@@ -1,0 +1,69 @@
+<div class="form-container">
+  <h2>Add New Product</h2>
+  <form [formGroup]="AddNewProduct" (ngSubmit)="submitAddNewProduct()" novalidate>
+
+    <!-- Product Name -->
+    <div class="form-group">
+      <label for="Name">Product Name</label>
+      <input type="text" id="Name" formControlName="Name" placeholder="Enter product name">
+      <small *ngIf="AddNewProduct.get('Name')?.invalid && AddNewProduct.get('Name')?.touched" class="error">
+        Name is required.
+      </small>
+    </div>
+
+    <!-- Product Code -->
+    <div class="form-group">
+      <label for="ProductCode">Product Code</label>
+      <input type="text" id="ProductCode" formControlName="ProductCode" placeholder="Enter product code">
+      <small *ngIf="AddNewProduct.get('ProductCode')?.invalid && AddNewProduct.get('ProductCode')?.touched" class="error">
+        Product code is required.
+      </small>
+    </div>
+
+    <!-- Category -->
+    <div class="form-group">
+      <label for="Category">Category</label>
+      <input type="text" id="Category" formControlName="Category" placeholder="Enter category">
+      <small *ngIf="AddNewProduct.get('Category')?.invalid && AddNewProduct.get('Category')?.touched" class="error">
+        Category is required.
+      </small>
+    </div>
+
+    <!-- Price -->
+    <div class="form-group">
+      <label for="Price">Price</label>
+      <input type="number" id="Price" formControlName="Price" placeholder="Enter price">
+      <small *ngIf="AddNewProduct.get('Price')?.invalid && AddNewProduct.get('Price')?.touched" class="error">
+        Price must be at least 1.
+      </small>
+    </div>
+
+    <!-- Minimum Quantity -->
+    <div class="form-group">
+      <label for="MinimumQuantity">Minimum Quantity</label>
+      <input type="number" id="MinimumQuantity" formControlName="MinimumQuantity" placeholder="Enter minimum quantity">
+      <small *ngIf="AddNewProduct.get('MinimumQuantity')?.invalid && AddNewProduct.get('MinimumQuantity')?.touched" class="error">
+        Minimum quantity must be at least 1.
+      </small>
+    </div>
+
+    <!-- Discount Rate -->
+    <div class="form-group">
+      <label for="DiscountRate">Discount Rate (%)</label>
+      <input type="number" id="DiscountRate" formControlName="DiscountRate" placeholder="Enter discount rate">
+      <small *ngIf="AddNewProduct.get('DiscountRate')?.invalid && AddNewProduct.get('DiscountRate')?.touched" class="error">
+        Discount rate is required.
+      </small>
+    </div>
+
+    <!-- Image File -->
+    <div class="form-group">
+      <label for="Image">Product Image</label>
+      <input type="file" id="Image" (change)="onFileSelected($event)">
+    </div>
+
+    <!-- Submit Button -->
+    <button type="submit" [disabled]="AddNewProduct.invalid">Add Product</button>
+
+  </form>
+</div>

@@ -1,0 +1,36 @@
+<div class="product-detail-container mt-5">
+  <div class="product-left">
+    <div class="main-image">
+           <img   [src]="'https://localhost:7094' + product.imageUrl" alt="thumb">
+    </div>
+    <div class="thumbnail-images">
+     
+      <img   [src]="'https://localhost:7094' + product.imageUrl" alt="thumb">
+     
+    </div>
+  </div>
+
+  <div class="product-right">
+    <h1 class="product-title">{{ product.name | titlecase }}</h1>
+    <p class="product-brand">Brand: <span>{{ product.category }}</span></p>
+
+    <div class="price-section">
+      <span class="current-price">${{ product.price  }}</span>
+ 
+      <span class="discount-badge" *ngIf="product.discountRate > 0">-{{ product.discountRate  }}%</span>
+    </div>
+
+    <p class="stock">{{product.minimumQuantity}}units left</p>
+
+    <button class="btn-add-cart">
+      <i class="fa-solid fa-cart-plus"></i> Add to cart
+    </button>
+
+    <div class="promotions">
+      <p> Enjoy free delivery on orders above 400 EGP.</p>
+      <p> Buy Now, Pay Later.</p>
+    </div>
+
+   
+  </div>
+</div>

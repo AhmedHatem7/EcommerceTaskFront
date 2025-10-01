@@ -1,0 +1,40 @@
+.logForm {
+  width: 65%;
+  height: auto;
+}
+
+.login {
+  width: 100%;
+  height: 100vh;
+  background: linear-gradient(to right, #f8f9fa, #fff);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+img {
+  object-fit: cover;
+}
+
+.Hotelier {
+  font-size: 40px;
+  font-weight: bold;
+  color: orchid;
+}
+
+.phOver {
+  overflow: hidden;
+}
+
+button {
+  background-color: orchid;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: rgb(212, 91, 208);
+}
+
+.formBackGround {
+  background-color: #f8f8f8;
+}

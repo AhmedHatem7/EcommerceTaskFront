@@ -1,0 +1,89 @@
+.update-form-container {
+  max-width: 500px;         
+  width: 90%;               
+  margin: 3rem auto;       
+  padding: 2rem;
+  background: linear-gradient(135deg, #ffffffcc 0%, #ffffffaa 100%);
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  box-sizing: border-box;   
+}
+
+.update-form-container h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #667eea;
+  font-weight: bold;
+  font-size: 1.8rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  position: relative;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #4754a0; 
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"],
+.form-group input[type="file"] {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  border: 1.5px solid #c3cfe2;
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+  background: #f0f4ff;
+  box-sizing: border-box;
+}
+
+.form-group input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 8px rgba(102, 126, 234, 0.3);
+}
+
+.error {
+  color: #f5576c;
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  font-weight: 500;
+  position: absolute;
+  bottom: -20px;
+}
+
+button[type="submit"] {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+  background: linear-gradient(135deg, #764ba2 0%, #667eea 100%);
+}
+
+button[type="submit"]:disabled {
+  background: #c3cfe2;
+  cursor: not-allowed;
+}
+
+.form-group input[type="file"] {
+  padding: 6px;
+  background: #f5f7fa;
+  border: 1px solid #c3cfe2;
+}
